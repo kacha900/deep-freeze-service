@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Freezer Studio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        /* Tamari shop no photo ahiya muki shaksho */
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('raju.jpeg'); 
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .gold-text { color: #D4AF37; }
+        .gold-bg { background-color: #D4AF37; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans leading-relaxed">
+
+    <nav class="bg-white/90 backdrop-blur-md sticky top-0 z-50 border-b border-slate-200">
+        <div class="container mx-auto px-8 py-5 flex justify-between items-center">
+            <div class="text-2xl font-light tracking-[0.2em] uppercase">
+                <span class="font-bold text-slate-800">FREEZER</span><span class="gold-text">STUDIO</span>
+            </div>
+            <div class="hidden md:flex space-x-10 text-sm font-medium tracking-widest uppercase">
+                <a href="#collection" class="hover:text-amber-600 transition">Collection</a>
+                <a href="#about" class="hover:text-amber-600 transition">About Us</a>
+                <a href="#contact" class="hover:text-amber-600 transition">Visit Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-bg h-[80vh] flex items-center justify-center text-center text-white px-6">
+        <div class="max-w-3xl">
+            <h2 class="text-sm uppercase tracking-[0.5em] mb-4 gold-text font-semibold">Krishna Refrigration Service</h2>
+            <h1 class="text-5xl md:text-7xl font-light mb-6">Modern Cooling For Your Business</h1>
+            <p class="text-lg opacity-80 mb-10 font-light">Quality & Reliability.</p>
+           
+<button onclick="openGallery()" style="background:#D4AF37; color:white; padding:15px 30px; border:none; cursor:pointer; font-weight:bold;">
+    VIEW SHOWROOM
+</button>
+
+<div id="galleryModal" style="display:none; position:fixed; z-index:999; left:0; top:0; width:100%; height:100%; background:rgba(0,0,0,0.9); overflow-y:auto; padding:20px;">
+    <div style="text-align:right;">
+        <button onclick="closeGallery()" style="color:white; font-size:40px; background:none; border:none; cursor:pointer;">&times;</button>
+    </div>
+    
+    <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap:15px; max-width:1000px; margin:auto;">
+        <div style="border:4px solid white;"><img src="r1.jpeg" style="width:100%; display:block;"></div>
+        <div style="border:4px solid white;"><img src="r2.jpeg" style="width:100%; display:block;"></div>
+        <div style="border:4px solid white;"><img src="r5.jpeg" style="width:100%; display:block;"></div>
+        <div style="border:4px solid white;"><img src="r4.jpeg" style="width:100%; display:block;"></div>
+        <div style="border:4px solid white;"><img src="r3.jpeg" style="width:100%; display:block;"></div>
+        <div style="border:4px solid white;"><img src="r6.jpeg" style="width:100%; display:block;"></div>
+    </div>
+</div>
+
+<script>
+    function openGallery() {
+        document.getElementById("galleryModal").style.display = "block";
+    }
+    function closeGallery() {
+        document.getElementById("galleryModal").style.display = "none";
+    }
+</script>
+        </div>
+    </header>
+
+    <section class="py-12 bg-white border-b">
+        <div class="container mx-auto px-8 flex flex-col md:flex-row justify-between items-center opacity-70 italic">
+            <p class="text-slate-500">* Special discounts available for bulk orders.</p>
+            <p class="text-slate-500">Free delivery within 10km radius.</p>
+            <p class="text-slate-500 italic">Festive Offers: Up to 10% Off</p>
+        </div>
+    </section>
+
+    <section id="collection" class="py-24 container mx-auto px-8">
+        <div class="text-center mb-16">
+            <h3 class="text-3xl font-light uppercase tracking-widest">Our Collection</h3>
+            <div class="w-20 h-1 gold-bg mx-auto mt-4"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+            <div class="group cursor-pointer"><div class="group border-b pb-10 mb-10">
+    <div class="relative overflow-hidden bg-gray-200 aspect-[4/5] mb-6">
+        <img src="sfv.jpeg">
+    </div>
+    <h4 class="text-xl font-medium mb-2 uppercase tracking-wider">Single Door Deluxe</h4>
+    <p class="text-slate-500 text-sm mb-4 italic">Premium Copper Cooling Technology</p>
+    
+    <button onclick="openModal('singleModal')" class="bg-slate-900 text-white px-6 py-2 uppercase text-[10px] font-bold tracking-widest hover:bg-[#D4AF37] transition shadow-md">
+        View Details & 2 Photos
+    </button>
+
+    <div id="singleModal" class="fixed inset-0 z-[9999] hidden bg-black/95 overflow-y-auto p-6">
+        <div class="max-w-4xl mx-auto mt-10">
+            <div class="flex justify-between items-center border-b border-white/10 pb-4 mb-8">
+                <h2 class="text-white text-2xl uppercase tracking-widest italic"><span class="gold-text font-bold">Single Door</span> Deluxe</h2>
+                <button onclick="closeModal('singleModal')" class="text-white text-5xl hover:text-red-500 transition">&times;</button>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-10 text-white">
+                <div class="space-y-4 bg-white/5 p-8 rounded-lg border border-white/10 shadow-2xl">
+                    <h3 class="gold-text text-sm uppercase tracking-[0.3em] mb-4 font-bold border-b border-gold-text pb-2">Technical Specs</h3>
+                     <p class="flex justify-between border-b border-white/5 pb-2 text-sm"><strong>Model:</strong> <span>IHT-175 SD*</span></p>
+                    <p class="flex justify-between border-b border-white/5 pb-2 text-sm"><strong>Company:</strong> <span>ICE MAKE</span></p>
+                    <p class="flex justify-between border-b border-white/5 pb-2 text-sm"><strong>Pipe Type:</strong> <span>100% Pure Aluminium</span></p>
+                    <p class="flex justify-between border-b border-white/5 pb-2 text-sm"><strong>Liter:</strong> <span class="text-white-400">175L,250L</span></p>
+                    <p class="flex justify-between text-sm"><strong>Warranty:</strong> <span>4 Years Compressor</span></p>
+                    <p class="flex justify-between border-b border-white/5 pb-2 text-sm"><strong>Price:</strong> <span class="gold-text">₹16,520/-</span></p>
+                    
+                    <div class="pt-6">
+                        <a href="https://wa.me/qr/GCUUUWX7XBP2M1" class="block text-center bg-green-600 text-white py-3 font-bold uppercase text-xs tracking-widest hover:bg-green-700 transition">Inquiry on WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="space-y-4">
+                    <div class="border-4 border-white shadow-xl">
+                        <img src="s2.jpeg">
+                    </div>
+                    <div class="border-4 border-white shadow-xl">
+                        <img src="haduuu.jpeg">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+               
+                <div class="mt-4 flex items-center space-x-4">
+                    
+                    
+                </div>
+            </div>
+
+            <div class="group cursor-pointer">
+                <div class="group border-b pb-10 mb-10">
+    <div class="relative overflow-hidden bg-gray-200 aspect-[4/5] mb-6">
+        <img src="dfv.jpeg">
+    </div>
+    <h4 class="text-xl font-medium mb-2 uppercase tracking-wider">Double Door Commercial</h4>
+    <p class="text-slate-500 text-sm mb-4 italic">Heavy Duty Storage for Business</p>
+    
+    <button onclick="openModal('doubleModal')" class="bg-slate-900 text-white px-6 py-2 uppercase text-[10px] font-bold tracking-widest hover:bg-[#D4AF37] transition shadow-md">
+        View Details & 5 Photos
+    </button>
+
+    <div id="doubleModal" class="fixed inset-0 z-[9999] hidden bg-black/95 overflow-y-auto p-6">
+        <div class="max-w-5xl mx-auto mt-10">
+            <div class="flex justify-between items-center border-b border-white/10 pb-4 mb-8">
+                <h2 class="text-white text-2xl uppercase tracking-widest italic"><span class="gold-text font-bold">Double Door</span> Pro</h2>
+                <button onclick="closeModal('doubleModal')" class="text-white text-5xl hover:text-red-500 transition">&times;</button>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-10 text-white">
+                <div class="space-y-4 bg-white/5 p-8 rounded-lg border border-white/10 shadow-2xl h-fit sticky top-10">
+                    <h3 class="gold-text text-sm uppercase tracking-[0.3em] mb-4 font-bold border-b border-gold-text pb-2">Commercial Specs</h3>
+                    <p class="flex justify-between border-b border-white/5 pb-2 text-sm"><strong>Company:</strong> <span>ICE MAKE</span></p>
+                    <p class="flex justify-between border-b border-white/5 pb-2 text-sm"><strong>Pipe Type:</strong> <span>Aluminium/Copper</span></p>
+                    <p class="flex justify-between border-b border-white/5 pb-2 text-sm"><strong>Capacity:</strong> <span>350L to 1000L</span></p>
+                    <p class="flex justify-between border-b border-white/5 pb-2 text-sm"><strong>Size:</strong> <span>All Type Avialable</span></p>
+                    <p class="flex justify-between text-sm"><strong>Warranty:</strong> <span>4 Years Compressor Warranty</span></p>
+                    <p class="flex justify-between border-b border-white/5 pb-2 text-sm"><strong>Price Range:</strong> <span class="gold-text">₹23,000 - ₹40,000/-</span></p>
+                    <div class="pt-6 text-center">
+                        <p class="text-[10px] opacity-50 mb-4">*Prices may vary based on capacity</p>
+                        <a href="https://wa.me/qr/GCUUUWX7XBP2M1" class="block bg-green-600 text-white py-3 font-bold uppercase text-xs tracking-widest hover:bg-green-700 transition">Get Best Quote on WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="col-span-2 border-2 border-white/20 rounded shadow-lg overflow-hidden">
+                        <img src="d1.jpeg">
+                    </div>
+                    <div class="border-2 border-white/20 rounded shadow-lg overflow-hidden">
+                        <img src="d3.jpeg">
+                    </div>
+                    <div class="border-2 border-white/20 rounded shadow-lg overflow-hidden">
+                        <img src="d2.jpeg">
+                    </div>
+                    <div class="border-2 border-white/20 rounded shadow-lg overflow-hidden">
+                        <img src="d4.jpeg">
+                    </div>
+                    <div class="border-2 border-white/20 rounded shadow-lg overflow-hidden">
+                        <img src="d5.jpeg">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+               
+                <div class="mt-4 flex items-center space-x-4">
+                    
+                </div>
+            </div>
+
+            <div class="group cursor-pointer">
+                <div class="group border-b pb-10 mb-10">
+    <div class="relative overflow-hidden bg-gray-200 aspect-[4/5] mb-6">
+        <img src="gfv.jpeg">
+    </div>
+    <h4 class="text-xl font-medium mb-2 uppercase tracking-wider">Curved Glass Display</h4>
+    <p class="text-slate-500 text-sm mb-4 italic">Heavy Duty Storage for Business</p>
+    
+    <button onclick="openModal('glassModal')" class="bg-slate-900 text-white px-6 py-2 uppercase text-[10px] font-bold tracking-widest hover:bg-[#D4AF37] transition shadow-md">
+        View Details & 3 Photos
+    </button>
+
+    <div id="glassModal" class="fixed inset-0 z-[9999] hidden bg-black/95 overflow-y-auto p-6">
+        <div class="max-w-5xl mx-auto mt-10">
+            <div class="flex justify-between items-center border-b border-white/10 pb-4 mb-8">
+                <h2 class="text-white text-2xl uppercase tracking-widest italic"><span class="gold-text font-bold">Curved Glass Door</span> Pro</h2>
+                <button onclick="closeModal('glassModal')" class="text-white text-5xl hover:text-red-500 transition">&times;</button>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-10 text-white">
+                <div class="space-y-4 bg-white/5 p-8 rounded-lg border border-white/10 shadow-2xl h-fit sticky top-10">
+                    <h3 class="gold-text text-sm uppercase tracking-[0.3em] mb-4 font-bold border-b border-gold-text pb-2">Restaurent Specs</h3>
+                    <p class="flex justify-between border-b border-white/5 pb-2 text-sm"><strong>Price Range:</strong> <span class="gold-text">₹25,000 - ₹45000/-</span></p>
+                    <p class="flex justify-between border-b border-white/5 pb-2 text-sm"><strong>Company:</strong> <span>ICE MAKE</span></p>
+                    <p class="flex justify-between border-b border-white/5 pb-2 text-sm"><strong>Size:</strong> <span>All Type avialable</span></p>
+                    <p class="flex justify-between border-b border-white/5 pb-2 text-sm"><strong>Capacity:</strong> <span>350L,450l,550L</span></p>
+                    <p class="flex justify-between border-b border-white/5 pb-2 text-sm"><strong>Pipe Type:</strong> <span>Aluminium</span></p>
+                    <p class="flex justify-between text-sm"><strong>Warranty:</strong> <span>4 Years Compressor Warranty</span></p>
+                    
+                    <div class="pt-6 text-center">
+                        <p class="text-[10px] opacity-50 mb-4">*Prices may vary based on capacity</p>
+                        <a href="https://wa.me/qr/GCUUUWX7XBP2M1" class="block bg-green-600 text-white py-3 font-bold uppercase text-xs tracking-widest hover:bg-green-700 transition">Get Best Quote on WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="col-span-2 border-2 border-white/20 rounded shadow-lg overflow-hidden">
+                        <img src="g1.jpeg">
+                    </div>
+                    <div class="border-2 border-white/20 rounded shadow-lg overflow-hidden">
+                        <img src="g2.jpeg">
+                    </div>
+                    <div class="border-2 border-white/20 rounded shadow-lg overflow-hidden">
+                        <img src="g3.jpeg">
+                    </div>
+                   
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+                
+                <div class="mt-4 flex items-center space-x-4">
+                   
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 bg-slate-900 text-white">
+        <div class="container mx-auto px-8">
+            <div class="grid md:grid-cols-2 gap-20">
+                <div>
+                    <h3 class="text-3xl font-light uppercase tracking-widest mb-8">Visit Our Showroom</h3>
+                    <p class="text-slate-400 mb-8 max-w-md">Come And Visit Our Showroom At Junagadh.MostWelcome Your freeze Choice Is Here</p>
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-4">
+                            <i class="fas fa-map-marker-alt gold-text"></i>
+                            <span>7-8,Pramukh Plaza,Madhuram,Junagadh.</span>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <i class="fas fa-phone-alt gold-text"></i>
+                            <span>+91 9898106164</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white/5 p-10 rounded-sm border border-white/10">
+                    <h4 class="text-xl mb-6 font-light italic text-center">Contact For Best Price</h4>
+                    <div class="flex flex-col space-y-4">
+                        <a href="tel:9898106164" class="text-center bg-white text-black py-4 uppercase text-xs tracking-widest font-bold hover:bg-gold-bg hover:text-white transition">Call Now</a>
+                        <a href="https://wa.me/qr/GCUUUWX7XBP2M1" class="text-center border border-white/30 py-4 uppercase text-xs tracking-widest font-bold hover:bg-green-600 transition">WhatsApp Inquiry</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center text-slate-500 text-xs tracking-widest uppercase border-t border-slate-800 bg-slate-900">
+        &copy; SINCE 1998 Freezer Studio | Designed BY RK
+    </footer>
+<script>
+    // Popup kholva mate
+    function openModal(id) {
+        var modal = document.getElementById(id);
+        if (modal) {
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden'; // Main page nu scrolling bandh thase
+        }
+    }
+
+    // Popup bandh karva mate
+    function closeModal(id) {
+        var modal = document.getElementById(id);
+        if (modal) {
+            modal.classList.add('hidden');
+            document.body.style.overflow = 'auto'; // Main page nu scrolling pachu chalu thase
+        }
+    }
+
+    // Modal ni bahar (black area ma) click kare to pan bandh thai jay
+    window.onclick = function(event) {
+        if (event.target.classList.contains('fixed')) {
+            event.target.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+    }
+</script>
+
+</body>
+</html>
